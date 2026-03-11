@@ -1,0 +1,108 @@
+/* remove margens padrão do navegador */
+@import url('https:fonts.googleapis..comcss2?family=Poppins:wght@300;400;500;700;800;&display=swap');
+*{ 
+    margin:0;
+    padding:0;
+    box-sizing: border-box;
+    font-family: 'Poppins', sans-serif;
+}
+/* fundo agora com um tom azul marinho, bem escuro para parecer app de música */
+body {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    background: #f5ee8c;
+}
+.container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+    max-width: 1200px;
+}
+/* Sombras ajustadas para um brilho sutil azulado */ 
+.container .card {
+box-shadow: inset 5px 5px 5px rgba(207, 119, 119, 0.4), inset -5px -5px 15px rgba(255, 255, 255, 255, 0.05), 5px 5px 15px rgba(161, 104, 104, 0.5);
+border-radius: 15px;
+margin: 30px;
+}
+.conteiner .card .box {
+position: absolute;
+top: 20px; 
+left: 20px;
+right: 20px;
+bottom: 20px;
+background: #b67149da;/* Fundo interno um pouco mais claro que o body */
+border: 1px solid #222;
+border-radius: 15px;
+display:flex;
+justify-content: center;
+align-items: center;
+transition: 0.5s;
+}
+.container .card:hover .box {
+    transform: translateY(-50px);
+    background: linear-gradient(45deg, #8e2de2, #4a00e0);
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
